@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd modern Puyo Puyo game with Next.js\n\n- Implement complete game logic with chain reactions\n- Create beautiful UI with gradient colors and animations\n- Add keyboard and touch controls\n- Include score tracking, next piece preview, and pause functionality\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
